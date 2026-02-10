@@ -86,15 +86,18 @@ Ensure you have the following installed:
 
 ### Configuration
 
-Edit `src/main/resources/application.properties` to match your local environment:
+Edit `src/main/resources/application.properties` to match your local environment.
 
+> **Note:** The `application.properties` file is not included in the repository for security reasons. You must create it manually or use environment variables.
+
+**Example `application.properties`:**
 ```properties
 spring.application.name=springbootrest
 
 # Database Configuration
 spring.datasource.url=jdbc:postgresql://localhost:5432/SpringJDBCDemo
-spring.datasource.username=postgres  <-- Change to your DB username
-spring.datasource.password=password123 <-- Change to your DB password
+spring.datasource.username=your_postgres_username
+spring.datasource.password=your_postgres_password
 spring.datasource.driver-class-name=org.postgresql.Driver
 
 # Hibernate Configuration
